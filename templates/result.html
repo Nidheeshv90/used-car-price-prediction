@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>prediction result</title>
+    <link rel="styleheet" type="text/css" href= "{{ url_for('static',filename='style.css')}}">
+</head>
+<body>
+ <div class="container">
+     <h2>predicted car price</h2>
+     <h1>₹{{ "{:,.2f}".format(price) }}</h1>
+     <br>
+     <a href="/input"><button>predict again</button></a>
+ </div>
+
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>used car price predicton</title>
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static',filename='style.css')}}">
+</head>
+<body>
+   <div class="container">
+       <h1> used car price prediction</h1>
+       <form action="/predict" method="POST">
+           <label for="year">year:</label>
+           <input type="number" id="year" name="year" required>
+           <label for="km_driven">kilometers driven:</label>
+           <input type="number" id="km_driven" name="km_driven" required>
+           <label for="fuel">fuel type:</label>
+           <select id="fuel" name="fuel" required>
+               <option value="petrol">petrol</option>
+               <option value="diesel">diesel</option>
+               <option value="cng">cng</option>
+               <option value="lpg">lpg</option>
+               <option value="electric">electric</option>
+
+           </select>
+           <label for="seller_type">seller_type:</label>
+           <select id="seller_type" name="seller_type" required>
+               <option value="individual">individual</option>
+               <option value="dealer">dealer</option>
+               <option value="trustmark dealer">trustmark dealer</option>
+           </select>
+
+           <label for="transmission">transmission</label>
+           <select id="transmission" name="transmission" required>
+               <option value="manual">manual</option>
+               <option value="automatic">automatic</option>
+           </select>
+
+           <label for="owner">owner:</label>
+           <select id="owner" name="owner" required>
+               <option value="first owner">first owner</option>
+               <option value="second owner">second owner</option>
+               <option value="third owner">third owner</option>
+               <option value="fourth owner">fourth owner</option>
+               <option value="test drive carr">test drive car</option>
+           </select>
+
+           <button type="submit">submit</button>
+       </form>
+   </div>
+
+</body>
+</html>
